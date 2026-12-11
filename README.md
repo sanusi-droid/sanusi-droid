@@ -23,6 +23,7 @@ This portfolio showcases selected projects, operational documentation and techni
 
 | Project | Key deliverables | Repository |
 |---|---|---|
+|Cybersecurity Control Mapping Framework | NIST CSF, NIST 800-53, ISO 27001, CIS CONTROL| [View Project](https://github.com/sanusi-droid/Cybersecurity-Control-Mapping-Framework)|
 | Enterprise Directory Administration | Directory configuration, user and group inventory | [View project](https://github.com/YOUR-USERNAME/directory-services) |
 | Identity Lifecycle Management | Joiner, mover and leaver workflows; provisioning evidence | [View project](https://github.com/YOUR-USERNAME/identity-lifecycle) |
 | Role-Based Access Control and MFA | RBAC matrix and authentication configuration | [View project](https://github.com/YOUR-USERNAME/access-management) |
